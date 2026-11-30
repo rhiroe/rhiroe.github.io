@@ -20,9 +20,9 @@
     "@dr.pogodin/react-helmet": "^3.3.3",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.0",
-    "@mui/icons-material": "^9.5.0",
+    "@mui/icons-material": "^9.6.0",
     "@mui/material": "^9.4.0",
-    "@mui/styled-engine-sc": "^9.5.0",
+    "@mui/styled-engine-sc": "^9.6.0",
     "@octokit/rest": "^22.0.1",
     "feed": "^6.0.0",
     "gray-matter": "^4.0.3",
@@ -40,7 +40,7 @@
     "remark-gfm": "^4.0.1",
     "remark-parse": "^11.0.0",
     "remark-rehype": "^11.1.2",
-    "styled-components": "^6.6.0"
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
